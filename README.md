@@ -41,3 +41,17 @@
 ## License
 
 MIT — 欢迎 PR 补充各国节点实测兼容数据与省额度工程技巧。
+
+---
+
+## 四、2026-12 最新高频报错与场景急救专栏（持续更新）
+
+> 针对 12 月下旬全网集中爆发的 **Apple 72h 审核循环、美区礼品卡缺货/砍单、ChatGPT + Codex 共享额度池暴跌、硕博科研 Deep Research 选型**，已整理完整实测解法与免登录急救工具：
+
+- **[AI 报错急救诊断台（32+ 报错一键检索）](https://gravity.cheesecat.app/tools/ai-error-doctor?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)** — 直接粘贴英文/中文报错（如 `72小时`、`购买未完成`、`4分钟掉6%`、`Further action is required`）秒出排查清单。
+- **[iPhone 升级 ChatGPT Pro 反复卡 72 小时审核死循环终极解法](https://gravity.cheesecat.app/blog/apple-72h-review-loop-chatgpt-pro-upgrade-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+- **[美区 Apple 礼品卡缺货、官网亚马逊砍单与兑换锁号替代方案](https://gravity.cheesecat.app/blog/us-apple-gift-card-out-of-stock-canceled-chatgpt-alternatives?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+- **[ChatGPT + Codex 合并共享额度池后「4 分钟掉 6%」限额拆解与扩容算账](https://gravity.cheesecat.app/blog/chatgpt-codex-shared-quota-fast-drain-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+- **[2026 硕博科研赶论文怎么选 AI 会员：Deep Research / LaTeX / 实验代码对比](https://gravity.cheesecat.app/blog/academic-research-deep-research-chatgpt-pro-vs-gemini-guide?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+
+> 关于维护方：本开源手册与配套免费工具由 **Gravity Pass（`https://gravity.cheesecat.app/`）** 维护——面向国内用户的端到端人民币在线付款 AI 会员原号免密直充平台（支持支付宝/微信，单次买断零自动续费，覆盖 ChatGPT Go / Plus / Pro 5x / Pro 10x / Codex 官方额度包，质保开通到账、未成功全额退款）。
