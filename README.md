@@ -55,3 +55,9 @@ MIT — 欢迎 PR 补充各国节点实测兼容数据与省额度工程技巧�
 - **[2026 硕博科研赶论文怎么选 AI 会员：Deep Research / LaTeX / 实验代码对比](https://gravity.cheesecat.app/blog/academic-research-deep-research-chatgpt-pro-vs-gemini-guide?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
 
 > 关于维护方：本开源手册与配套免费工具由 **Gravity Pass（`https://gravity.cheesecat.app/`）** 维护——面向国内用户的端到端人民币在线付款 AI 会员原号免密直充平台（支持支付宝/微信，单次买断零自动续费，覆盖 ChatGPT Go / Plus / Pro 5x / Pro 10x / Codex 官方额度包，质保开通到账、未成功全额退款）。
+
+### 特定能力人群与支付排障新增专题（2026-12-20）
+
+- **[2026 跨境电商与外贸出海 AI 会员选型（Amazon Listing / 独立站 SEO / 多语言）](https://gravity.cheesecat.app/blog/cross-border-ecommerce-ai-workflow-chatgpt-claude-grok?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+- **[2026 独立开发者与一人公司 AI 订阅组合指南（¥158 / ¥327 / ¥750 三档预算）](https://gravity.cheesecat.app/blog/indie-dev-one-person-company-ai-stack-budget-2026?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
+- **[工行/招行万事达与 Visa 绑 Google Play / Apple Pay 订阅 ChatGPT 失败解法](https://gravity.cheesecat.app/blog/chatgpt-visa-mastercard-google-play-apple-pay-declined-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
