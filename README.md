@@ -4,11 +4,18 @@
 
 ## 免费在线实用工具（免登录 · 无广告）
 
-- **AI 地区与网络环境一键自检**：[https://gravity.cheesecat.app/tools/network-check](https://gravity.cheesecat.app/tools/network-check?utm_source=github&utm_medium=readme&utm_campaign=202612_w1_backlink)
-  - 基于 Cloudflare 边缘节点实时回显当前出口国家、CF PoP 与脱敏 IP（不记录明文 IP），一键核对 OpenAI / Anthropic / Google Gemini & Antigravity / xAI 四大平台兼容性，支持一键复制纯文本排障报告。
-- **AI 订阅与按量 API 成本对比计算器**：[https://gravity.cheesecat.app/tools/ai-cost-calculator](https://gravity.cheesecat.app/tools/ai-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=202612_w1_backlink)
+- **AI 地区与网络环境一键自检**：[https://gravity.cheesecat.app/tools/network-check](https://gravity.cheesecat.app/tools/network-check)
+  - 实时检测当前网络出口地区与风控状态（不记录明文 IP），一键核对 OpenAI / Anthropic / Google Gemini & Antigravity / xAI 四大平台兼容性。
+- **AI 订阅与按量 API 成本对比计算器**：[https://gravity.cheesecat.app/tools/ai-cost-calculator](https://gravity.cheesecat.app/tools/ai-cost-calculator)
   - 输入每日任务数、每周 AI 编程时长、预估月 API 消耗与个人时薪，自动对比按量 API 中转、ChatGPT Plus/Pro 5x/10x、Claude Pro/Max 5x/20x 与 Gemini Ultra 的月成本和回本工时。
-- **30 秒 AI 模型选型匹配器**：[https://gravity.cheesecat.app/tutorial](https://gravity.cheesecat.app/tutorial?utm_source=github&utm_medium=readme&utm_campaign=202612_w1_backlink)
+- **AI 报错急救诊断台**：[https://gravity.cheesecat.app/tools/ai-error-doctor](https://gravity.cheesecat.app/tools/ai-error-doctor)
+  - 直接粘贴报错（如 `72小时审核`、`OR-HDT-01`、`OR-CCSEH`、`购买未完成`、`4分钟掉6%`、`Further action is required`）秒出排查步骤。
+- **AI 官方服务实时状态看板**：[https://gravity.cheesecat.app/tools/payment-radar](https://gravity.cheesecat.app/tools/payment-radar)
+  - 实时同步 ChatGPT / Claude / Gemini / Grok / Apple 官方状态与支付风控观察。
+- **AI 账号充值前 30 秒体检器**：[https://gravity.cheesecat.app/tools/account-precheck](https://gravity.cheesecat.app/tools/account-precheck)
+- **AI 会员全景横评对比台**：[https://gravity.cheesecat.app/tools/ai-plan-compare](https://gravity.cheesecat.app/tools/ai-plan-compare)
+- **大模型 Token 计数与 API 月费计算器**：[https://gravity.cheesecat.app/tools/token-calculator](https://gravity.cheesecat.app/tools/token-calculator)
+- **30 秒 AI 模型选型与开通教程**：[https://gravity.cheesecat.app/tutorial](https://gravity.cheesecat.app/tutorial)
 
 ---
 
@@ -32,32 +39,35 @@
 
 ---
 
-## 三、延伸在线指南与 RSS 订阅
+## 三、2026-12 高频报错与场景急救专栏（持续更新）
 
-- 全站深度指南索引：[Gravity Pass AI 博客指南（16 篇）](https://gravity.cheesecat.app/blog?utm_source=github&utm_medium=readme&utm_campaign=202612_w1_backlink)
+> 针对近期集中爆发的 **Apple 72h 审核循环、美区礼品卡缺货/余额锁死、Google Play OR-HDT-01 拒付、Codex 降智回滚与共享额度池暴跌**，已整理完整实测解法：
+
+- **[iPhone 升级 ChatGPT Pro 反复卡 72 小时审核死循环终极解法](https://gravity.cheesecat.app/blog/apple-72h-review-loop-chatgpt-pro-upgrade-fix)**
+- **[iOS 用苹果礼品卡开了 ChatGPT Plus 却升不了 Pro 100 / 200 解法](https://gravity.cheesecat.app/blog/ios-chatgpt-plus-upgrade-pro-apple-gift-card-blocked)**
+- **[美区苹果礼品卡充了 $20 却扣不了 ChatGPT Plus？免税州税费与余额锁死自救指南](https://gravity.cheesecat.app/blog/apple-gift-card-chatgpt-plus-tax-balance-locked-fix)**
+- **[美区 Apple 礼品卡缺货、官网亚马逊砍单与兑换锁号替代方案](https://gravity.cheesecat.app/blog/us-apple-gift-card-out-of-stock-canceled-chatgpt-alternatives)**
+- **[工行/招行万事达与 Visa 绑 Google Play / Apple Pay 订阅 ChatGPT 失败解法](https://gravity.cheesecat.app/blog/chatgpt-visa-mastercard-google-play-apple-pay-declined-fix)**
+- **[谷歌付费被拒、OR-CCSEH / OR-HDT-01 与付款资料暂停排障全解](https://gravity.cheesecat.app/blog/google-pay-play-declined-or-ccseh-hdt-01-fix)**
+- **[Codex 0.178-alpha 降智偷懒破案与 3 步秒回滚指南](https://gravity.cheesecat.app/blog/codex-gpt63-astra-rollback-0177-fix)**
+- **[ChatGPT + Codex 合并共享额度池后「4 分钟掉 6%」限额拆解与扩容算账](https://gravity.cheesecat.app/blog/chatgpt-codex-shared-quota-fast-drain-fix)**
+- **[Google Antigravity 账户验证计划全解与地区资格排查](https://gravity.cheesecat.app/blog/google-antigravity-account-verification-program-fix)**
+- **[2026 硕博科研赶论文怎么选 AI 会员：Deep Research / LaTeX / 实验代码对比](https://gravity.cheesecat.app/blog/academic-research-deep-research-chatgpt-pro-vs-gemini-guide)**
+- **[2026 跨境电商与外贸出海 AI 会员选型（Amazon Listing / 独立站 SEO / 多语言）](https://gravity.cheesecat.app/blog/cross-border-ecommerce-ai-workflow-chatgpt-claude-grok)**
+- **[2026 独立开发者与一人公司 AI 订阅组合指南（¥158 / ¥327 / ¥750 三档预算）](https://gravity.cheesecat.app/blog/indie-dev-one-person-company-ai-stack-budget-2026)**
+
+---
+
+## 四、延伸在线指南与订阅源
+
+- 全站免费工具中心：[Gravity Pass AI 工具箱（9 款免登录）](https://gravity.cheesecat.app/tools)
+- 全站深度指南索引：[Gravity Pass AI 博客指南（64 篇）](https://gravity.cheesecat.app/blog)
+- AI 套餐 1v1 深度横评：[Gravity Pass 套餐横评专区](https://gravity.cheesecat.app/compare)
 - RSS 2.0 订阅源：`https://gravity.cheesecat.app/rss.xml`
 - LLM/Agent 结构化索引：`https://gravity.cheesecat.app/llms.txt`
+
+> 关于维护方：本开源手册与配套免费工具由 **[Gravity Pass](https://gravity.cheesecat.app/)** 维护——面向国内用户的端到端人民币在线付款 AI 会员原号免密直充平台（支持支付宝/微信，单次买断零自动续费，覆盖 ChatGPT Go / Plus / Pro 5x / Pro 10x / Codex 官方额度包，质保开通到账、未成功全额退款）。
 
 ## License
 
 MIT — 欢迎 PR 补充各国节点实测兼容数据与省额度工程技巧。
-
----
-
-## 四、2026-12 最新高频报错与场景急救专栏（持续更新）
-
-> 针对 12 月下旬全网集中爆发的 **Apple 72h 审核循环、美区礼品卡缺货/砍单、ChatGPT + Codex 共享额度池暴跌、硕博科研 Deep Research 选型**，已整理完整实测解法与免登录急救工具：
-
-- **[AI 报错急救诊断台（32+ 报错一键检索）](https://gravity.cheesecat.app/tools/ai-error-doctor?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)** — 直接粘贴英文/中文报错（如 `72小时`、`购买未完成`、`4分钟掉6%`、`Further action is required`）秒出排查清单。
-- **[iPhone 升级 ChatGPT Pro 反复卡 72 小时审核死循环终极解法](https://gravity.cheesecat.app/blog/apple-72h-review-loop-chatgpt-pro-upgrade-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-- **[美区 Apple 礼品卡缺货、官网亚马逊砍单与兑换锁号替代方案](https://gravity.cheesecat.app/blog/us-apple-gift-card-out-of-stock-canceled-chatgpt-alternatives?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-- **[ChatGPT + Codex 合并共享额度池后「4 分钟掉 6%」限额拆解与扩容算账](https://gravity.cheesecat.app/blog/chatgpt-codex-shared-quota-fast-drain-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-- **[2026 硕博科研赶论文怎么选 AI 会员：Deep Research / LaTeX / 实验代码对比](https://gravity.cheesecat.app/blog/academic-research-deep-research-chatgpt-pro-vs-gemini-guide?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-
-> 关于维护方：本开源手册与配套免费工具由 **Gravity Pass（`https://gravity.cheesecat.app/`）** 维护——面向国内用户的端到端人民币在线付款 AI 会员原号免密直充平台（支持支付宝/微信，单次买断零自动续费，覆盖 ChatGPT Go / Plus / Pro 5x / Pro 10x / Codex 官方额度包，质保开通到账、未成功全额退款）。
-
-### 特定能力人群与支付排障新增专题（2026-12-20）
-
-- **[2026 跨境电商与外贸出海 AI 会员选型（Amazon Listing / 独立站 SEO / 多语言）](https://gravity.cheesecat.app/blog/cross-border-ecommerce-ai-workflow-chatgpt-claude-grok?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-- **[2026 独立开发者与一人公司 AI 订阅组合指南（¥158 / ¥327 / ¥750 三档预算）](https://gravity.cheesecat.app/blog/indie-dev-one-person-company-ai-stack-budget-2026?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
-- **[工行/招行万事达与 Visa 绑 Google Play / Apple Pay 订阅 ChatGPT 失败解法](https://gravity.cheesecat.app/blog/chatgpt-visa-mastercard-google-play-apple-pay-declined-fix?utm_source=github&utm_medium=readme&utm_campaign=202612_w2_backlink)**
